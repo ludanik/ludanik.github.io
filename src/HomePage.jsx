@@ -12,22 +12,19 @@ const handleResize = () => {
       setIsMobile(false)
   }
 }
-  useEffect(() => {
-  window.addEventListener("load", handleResize)
-})
 
   useEffect(() => {
-  window.addEventListener("focus", handleResize)
-})
-
-  useEffect(() => {
-  window.addEventListener("resize", handleResize)
+  window.addEventListener("resize", handleResize);
 })
 
   useEffect(() => {
     // Set initial theme
     document.documentElement.className = isDarkMode ? 'dark' : 'light';
   }, [isDarkMode]);
+
+  useEffect(() => {
+    handleResize()
+  })
 
   const toggleTheme = () => {
     setIsDarkMode(!isDarkMode);
