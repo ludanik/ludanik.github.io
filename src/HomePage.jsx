@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 const HomePage = () => {
-  const [isDarkMode, setIsDarkMode] = useState(true);
+  const [isDarkMode, setIsDarkMode] = useState(false);
   const [isMobile, setIsMobile] = useState(false)
 
   //choose the screen size 
@@ -82,10 +82,10 @@ const handleResize = () => {
           </div>
           {isMobile ? (
           <div className="flex flex-column gap-4 mb-8">
-            <a className="neu-button w-full text-2xl font-medium" href="https://example.com">
+            <a className="neu-button w-full text-2xl font-medium" href="https://drive.google.com/file/d/1HfoTa-C2M2GfTO01egB3A7RMKIgZ4d8S/view">
               Resume
             </a>
-            <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium" href="https://example.com">
+            <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium">
               Projects
             </a>
             <a className="neu-button w-full text-2xl font-medium" href="https://cal.com/ludanik/">
@@ -94,10 +94,10 @@ const handleResize = () => {
           </div>
 ) : (
           <div className="flex gap-4 mb-8">
-            <a className="neu-button w-full text-2xl font-medium" href="https://example.com">
+            <a className="neu-button w-full text-2xl font-medium" href="https://drive.google.com/file/d/1HfoTa-C2M2GfTO01egB3A7RMKIgZ4d8S/view">
               Resume
             </a>
-            <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium" href="https://example.com">
+            <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium">
               Projects
             </a>
             <a className="neu-button w-full text-2xl font-medium" href="https://cal.com/ludanik/">
