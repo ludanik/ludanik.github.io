@@ -17,6 +17,10 @@ const handleResize = () => {
 })
 
   useEffect(() => {
+  window.addEventListener("focus", handleResize)
+})
+
+  useEffect(() => {
   window.addEventListener("resize", handleResize)
 })
 
