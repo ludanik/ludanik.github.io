@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 
 const HomePage = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);
-  const [isMobile, setIsMobile] = useState(false)
+  const [isMobile, setIsMobile] = useState(true)
 
   //choose the screen size 
 const handleResize = () => {
@@ -12,6 +12,10 @@ const handleResize = () => {
       setIsMobile(false)
   }
 }
+  useEffect(() => {
+  window.addEventListener("load", handleResize)
+})
+
   useEffect(() => {
   window.addEventListener("resize", handleResize)
 })
