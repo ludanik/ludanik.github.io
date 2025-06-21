@@ -1,4 +1,9 @@
 import React, { useState, useEffect } from 'react';
+import Pdf from "../documents/resume_ianludanik.pdf";
+
+const onResumeClick = () => {
+  window.open(Pdf);
+}
 
 const HomePage = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);
@@ -87,7 +92,7 @@ const handleResize = () => {
           </div>
           {isMobile ? (
           <div className="flex flex-column gap-4 mb-8">
-            <a className="neu-button w-full text-2xl font-medium" href="https://drive.google.com/file/d/1HfoTa-C2M2GfTO01egB3A7RMKIgZ4d8S/view">
+            <a onClick={onResumeClick} className="neu-button w-full text-2xl font-medium">
               Resume
             </a>
             <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium">
@@ -99,7 +104,7 @@ const handleResize = () => {
           </div>
 ) : (
           <div className="flex gap-4 mb-8">
-            <a className="neu-button w-full text-2xl font-medium" href="https://drive.google.com/file/d/1HfoTa-C2M2GfTO01egB3A7RMKIgZ4d8S/view">
+            <a onClick={onResumeClick} className="neu-button w-full text-2xl font-medium">
               Resume
             </a>
             <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium">
