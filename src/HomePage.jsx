@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import Pdf from "../documents/resume_ianludanik.pdf";
+// import Pdf from "../documents/resume_ianludanik.pdf";
 
 const onResumeClick = () => {
-  window.open(Pdf);
+  // window.open(Pdf);
 }
 
 const HomePage = () => {
