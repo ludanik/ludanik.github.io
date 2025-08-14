@@ -6,7 +6,7 @@ const onResumeClick = () => {
 }
 
 const HomePage = () => {
-  const [isDarkMode, setIsDarkMode] = useState(false);
+  const [isDarkMode, setIsDarkMode] = useState(true);
   const [isMobile, setIsMobile] = useState(true)
 
   //choose the screen size 
