@@ -104,9 +104,6 @@ const handleResize = () => {
           </div>
 ) : (
           <div className="flex gap-4 mb-8">
-            <a onClick={onResumeClick} className="neu-button w-full text-2xl font-medium">
-              Resume
-            </a>
             <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium">
               Projects
             </a>
