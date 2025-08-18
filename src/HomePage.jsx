@@ -54,20 +54,19 @@ const handleResize = () => {
 )}
       </button>
 
-      <div className="my-container center">
+      <div className="my-container center" >
         {/* Main Profile Card */}
         <div className="my-card">
           {/* Introduction Text */}
-          <div className="mb-8">
-            <p className="text-xl mb-6">
-              👋 Hey, I'm <span className="font-medium">Ian!</span> I'm a software engineer who enjoys exploring 
-              different corners of tech, from web apps to robots to whatever 
-              catches my curiosity next.
-            </p>
-            <p className="text-xl">
-              Outside of coding, I enjoy flying (and occasionally crashing) FPV 
-              drones, rock climbing, and weightlifting.
-            </p>
+          <div class="flex flex-column items-center gap-4 mb-8">
+            <header>
+              <h1 class="text-10xl same-font-serif">Ian Ludanik</h1>
+            </header>
+            <div class="flex flex-column items-center gap-2">
+              <h2 class="text-3xl">Software Engineer</h2>
+              <h2>Computer Science @ York University</h2>
+              <h2>Previously @ Microsoft</h2>
+            </div>
           </div>
 
           {/* Social Icons Row */}
@@ -92,21 +91,12 @@ const handleResize = () => {
           </div>
           {isMobile ? (
           <div className="flex flex-column gap-4 mb-8">
-            <a onClick={onResumeClick} className="neu-button w-full text-2xl font-medium">
-              Resume
-            </a>
-            <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium">
-              Projects
-            </a>
             <a className="neu-button w-full text-2xl font-medium" href="https://cal.com/ludanik/">
               Let's Chat
             </a>
           </div>
 ) : (
           <div className="flex gap-4 mb-8">
-            <a href="https://github.com/ludanik" className="neu-button w-full text-2xl font-medium">
-              Projects
-            </a>
             <a className="neu-button w-full text-2xl font-medium" href="https://cal.com/ludanik/">
               Let's Chat
             </a>
